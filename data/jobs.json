@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:04:56.165288+00:00",
+  "updated_at": "2026-12-03T08:18:39.693029+00:00",
   "jobs": [
     {
       "fingerprint": "d0591562368c7d40263e26b7f94e5a4974352ab2bde60ac9fe4532100ba54e03",
@@ -3611,7 +3611,7 @@
     }
   ],
   "ingestion": {
-    "fetched_relevant": 232,
+    "fetched_relevant": 231,
     "sources_succeeded": 8,
     "sources_configured": 8,
     "errors": []
