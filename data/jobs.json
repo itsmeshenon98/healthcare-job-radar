@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:16:03.544875+00:00",
+  "updated_at": "2026-12-25T22:34:07.593320+00:00",
   "jobs": [
     {
       "fingerprint": "f308d7253466098f1572357db8dff3e5b69272926a49c75ed3d9e010877f144d",
@@ -4366,6 +4366,17 @@
       "company": "100ms",
       "location": "Bengaluru",
       "description": "About 100ms\n100ms is building AI agents that automate complex patient access workflows in U.S. healthcare - starting with benefits verification, prior authorization, and referral intake in specialty pharmacy.\nWe help care teams reduce delays and administrative burden so that patients can start treatment faster. Our automation platform combines deep healthcare knowledge with LLM-based agents and robust ops infrastructure.\nYou’ll be joining a specialized team at 100ms focused on healthcare automation using AI.",
+      "posted_at": null
+    },
+    {
+      "fingerprint": "7f4240793c41796891bd3c1a5584855004eeb406a22d20ba8350cf7c098667c8",
+      "source": "Lever",
+      "source_job_id": "a545f716-7ab1-458b-a26b-8cd05ec06ade",
+      "url": "https://jobs.lever.co/endpointclinical/a545f716-7ab1-458b-a26b-8cd05ec06ade",
+      "title": "2153469-Test Engineer",
+      "company": "Endpoint Clinical",
+      "location": "Hyderabad, India",
+      "description": "About Us:\n\nEndpoint is an interactive response technology (IRT®) systems and solutions provider that supports the life sciences industry. Since 2009, we have been working with a single vision in mind, to help sponsors and pharmaceutical companies achieve clinical trial success. Our solutions, realized through the proprietary PULSE® platform, have proven to maximize the supply chain, minimize operational costs, and ensure timely and accurate patient dosing. Endpoint is headquartered in Raleigh-Durham, North Carolina with offices across the United States, Europe, and Asia. \n\n\nPosition Overview: \n \nThe Software Test Engineer is responsible for the testing and validation of the IRT systems. Working closely with the Lead Test Engineer and Project team, they are responsible for delivering a high quality system to the client.\n \nResponsibilities:\nResponsible for testing through the entire lifecycle of a project, including test case development, execution and verification.\nTracking and reporting software defects, along with verifying resolved issues in ticket tracking application.\nAssist in on-going process improvement for test case management.\nManages defects and reports testing status to project teams and Lead Test Engineer.\nProvide the project team with testing progress and continuous risk assessment during the Testing phase.\nSupport validation efforts by acquiring evidence during testing phase, as well as generating validation reports at cycle end.\nProactively works to understand the major components of the product through training and client assignments.\nQualifications: \n \nEducation:\nBachelor's degree or equivalent and/or appropriate experience\nExperience:\n2-4 years’ experience working in software development or software testing/ Quality Assurance.\nSome experience with testing automation.\nStrong ability to understand technical software concepts and comfortable interacting with databases.\nPrevious experience working in a fast-paced, entrepreneurial environment preferred.\nPrior experience testing voice (IVR) web (IWR) and mobile (IMR) platforms a big plus.\nSkills: \nStrong attention to detail.\nExcellent time management skills.\nGood communication skills.\nA high-level of attention to detail with excellent organizational skills and a proven ability to multi-task.\nStrong interpersonal skills with the ability to work effectively with a wide variety of professionals.\nendpoint is an equal opportunities employer AA/M/F/Veteran/Disability.    \n \nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n#LI-MT1",
       "posted_at": null
     }
   ],
